@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Сторінка фотопослуг із пакетами портретної, весільної, сімейної, корпоративної та предметної зйомки, а також формою заявки.">
+    <title>Фотопослуги | Olena Photo</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+    <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Olena Photo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="services.html">Послуги</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header mt-5">
+            <div class="container">
+                <span class="badge badge-soft mb-3">Пакети зйомки</span>
+                <h1 class="display-5 fw-bold mb-3">Фотопослуги</h1>
+                <p class="lead text-secondary mb-0">На сторінці подано основні напрями фотозйомки, орієнтовну вартість і форму заявки, яка формує повідомлення з усіма заповненими полями.</p>
+            </div>
+        </section>
+
+        <section class="section-space">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Доступні формати роботи</h2>
+                    <p class="section-text mx-auto" style="max-width: 760px;">Картки допомагають користувачу швидко порівняти послуги та перейти до заповнення заявки на зйомку.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <img src="assets/img/portrait.svg" alt="Портретна зйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Портретна зйомка</h3>
+                                <p class="section-text">Індивідуальна або сімейна фотосесія в студії чи на міській локації.</p>
+                                <p class="price-text">від 3000 грн</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <img src="assets/img/wedding.svg" alt="Весільна зйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Весільна зйомка</h3>
+                                <p class="section-text">Повний супровід весільного дня, репортаж і портретна серія пари.</p>
+                                <p class="price-text">від 25000 грн</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <img src="assets/img/corporate.svg" alt="Корпоративна зйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Корпоративна зйомка</h3>
+                                <p class="section-text">Фотографії команди, бізнес-портрети та зйомка корпоративних заходів.</p>
+                                <p class="price-text">від 5000 грн</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space bg-light">
+            <div class="container">
+                <div class="row g-5 align-items-start">
+                    <div class="col-lg-5">
+                        <h2 class="section-title">Що входить у підготовку</h2>
+                        <p class="section-text">Перед зйомкою уточнюється мета фотосесії, формат використання фотографій, бажаний стиль, місце проведення та орієнтовний час. Такий підхід дозволяє підготувати зрозумілий сценарій і зменшити кількість непорозумінь під час роботи.</p>
+                        <ul class="feature-list">
+                            <li>попередня консультація щодо стилю та локації;</li>
+                            <li>добір референсів і планування кадрів;</li>
+                            <li>обробка фотографій у єдиному стилі;</li>
+                            <li>передача готових матеріалів через онлайн-галерею.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="form-panel">
+                            <h2 class="h3 fw-bold mb-3">Заявка на розрахунок зйомки</h2>
+                            <p class="section-text">Форма збирає всі введені дані та відкриває поштовий клієнт із підготовленим повідомленням.</p>
+                            <div id="formResult" class="alert alert-success d-none" role="status"></div>
+                            <form id="bookingForm" method="post">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="clientName">Ім'я клієнта</label>
+                                        <input class="form-control" id="clientName" name="clientName" type="text" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="email">Email</label>
+                                        <input class="form-control" id="email" name="email" type="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="phone">Телефон</label>
+                                        <input class="form-control" id="phone" name="phone" type="tel" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="service">Тип послуги</label>
+                                        <select class="form-select" id="service" name="service" required>
+                                            <option value="">Оберіть послугу</option>
+                                            <option value="Портретна зйомка">Портретна зйомка</option>
+                                            <option value="Весільна зйомка">Весільна зйомка</option>
+                                            <option value="Корпоративна зйомка">Корпоративна зйомка</option>
+                                            <option value="Предметна зйомка">Предметна зйомка</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="date">Бажана дата</label>
+                                        <input class="form-control" id="date" name="date" type="date" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="city">Місто або локація</label>
+                                        <input class="form-control" id="city" name="city" type="text" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="message">Короткий опис зйомки</label>
+                                        <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="Погоджено" id="agreement" name="agreement" required>
+                                            <label class="form-check-label" for="agreement">Підтверджую правильність введених даних</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-dark-custom" type="submit">Відправити заявку</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer py-4">
+        <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">© <span id="currentYear"></span> Olena Photo. Навчальний веб-сайт портфоліо фотографа.</p>
+            <div class="d-flex gap-3">
+                <a href="index.html">Головна</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="services.html">Послуги</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

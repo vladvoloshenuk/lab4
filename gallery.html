@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Галерея робіт фотографа з прикладами портретної, весільної, сімейної, корпоративної та предметної фотозйомки.">
+    <title>Галерея робіт | Olena Photo</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+    <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Olena Photo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Галерея</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Послуги</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header mt-5">
+            <div class="container">
+                <span class="badge badge-soft mb-3">Роботи фотографа</span>
+                <h1 class="display-5 fw-bold mb-3">Галерея робіт</h1>
+                <p class="lead text-secondary mb-0">Сторінка містить приклади різних напрямів фотозйомки та дозволяє відфільтрувати роботи за категоріями.</p>
+            </div>
+        </section>
+
+        <section class="section-space">
+            <div class="container">
+                <div class="gallery-toolbar mb-5">
+                    <h2 class="h4 fw-bold mb-3">Фільтр за типом зйомки</h2>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-outline-custom filter-btn active" type="button" data-filter="all">Усі роботи</button>
+                        <button class="btn btn-outline-custom filter-btn" type="button" data-filter="portrait">Портрет</button>
+                        <button class="btn btn-outline-custom filter-btn" type="button" data-filter="wedding">Весілля</button>
+                        <button class="btn btn-outline-custom filter-btn" type="button" data-filter="business">Бізнес</button>
+                        <button class="btn btn-outline-custom filter-btn" type="button" data-filter="family">Сім'я</button>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="wedding">
+                        <article class="photo-card">
+                            <img src="assets/img/wedding.svg" alt="Весільна фотозйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Весільна церемонія</h3>
+                                <p class="section-text">Серія показує репортажний підхід до зйомки подій та емоцій пари.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/wedding.svg" data-title="Весільна церемонія" data-description="Репортажна серія з акцентом на емоціях, світлі та деталях події.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="portrait">
+                        <article class="photo-card">
+                            <img src="assets/img/portrait.svg" alt="Портретна фотозйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Індивідуальний портрет</h3>
+                                <p class="section-text">Приклад портрету для особистого бренду, резюме або соціальних мереж.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/portrait.svg" data-title="Індивідуальний портрет" data-description="Портретна серія з природною постановкою, м'яким світлом і лаконічним фоном.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="business">
+                        <article class="photo-card">
+                            <img src="assets/img/corporate.svg" alt="Корпоративна фотозйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Командна зйомка</h3>
+                                <p class="section-text">Фото для корпоративного сайту, презентацій і сторінок компанії.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/corporate.svg" data-title="Командна зйомка" data-description="Корпоративна зйомка для бізнесу, яка демонструє команду та робоче середовище.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="business">
+                        <article class="photo-card">
+                            <img src="assets/img/product.svg" alt="Предметна фотозйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Предметний каталог</h3>
+                                <p class="section-text">Серія для презентації товарів в інтернет-магазині або рекламному каталозі.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/product.svg" data-title="Предметний каталог" data-description="Предметна зйомка з акцентом на форму, матеріал, колір і комерційне використання.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="family">
+                        <article class="photo-card">
+                            <img src="assets/img/family.svg" alt="Сімейна фотозйомка">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Сімейна історія</h3>
+                                <p class="section-text">Тепла серія, спрямована на природні взаємодії та живі моменти.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/family.svg" data-title="Сімейна історія" data-description="Сімейна зйомка, у якій основну увагу приділено взаємодії людей та емоціям.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 gallery-item" data-category="wedding">
+                        <article class="photo-card">
+                            <img src="assets/img/event.svg" alt="Фотозйомка події">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Репортаж події</h3>
+                                <p class="section-text">Приклад зйомки, де важливо передати атмосферу та послідовність події.</p>
+                                <button class="btn btn-dark-custom btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" data-image="assets/img/event.svg" data-title="Репортаж події" data-description="Подієва фотозйомка з фіксацією ключових моментів, деталей і загальної атмосфери.">Переглянути</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="photoModalLabel">Назва роботи</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img id="photoModalImage" class="modal-img mb-3" src="assets/img/hero.svg" alt="Зображення роботи">
+                        <p id="photoModalText" class="section-text mb-0">Опис роботи.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer py-4">
+        <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">© <span id="currentYear"></span> Olena Photo. Навчальний веб-сайт портфоліо фотографа.</p>
+            <div class="d-flex gap-3">
+                <a href="index.html">Головна</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="services.html">Послуги</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
